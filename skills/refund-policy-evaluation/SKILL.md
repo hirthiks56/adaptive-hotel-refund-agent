@@ -1,8 +1,8 @@
 
 ---
 name: refund-policy-evaluation
-description: 
-  Evaluate the policy for a refund request
+description: >
+  evals policy for refund.
 ---
 
 ## Purpose
