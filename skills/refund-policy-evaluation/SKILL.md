@@ -1,8 +1,10 @@
+
 ---
 name: refund-policy-evaluation
 description: >
-evaluate the policy for a refund of a reservation
+  Evaluate the policy for a refund request
 ---
+
 ## Purpose
 Evaluate the policy basis for a hotel refund request after reservation details have been validated.
 
