@@ -1,1 +1,29 @@
+name: hotel-refund-agent
 
+version: "1.0.0"
+
+description: >
+  Evaluates hotel refund requests and automatically
+  simulates eligible refunds according to hotel policies.
+
+runtime:
+  type: microsoft-copilot
+  execution_mode: simulation
+
+instructions: agents/refund-agent/instructions.md
+
+skills:
+  - reservation-validation
+  - refund-policy-evaluation
+  - refund-calculation
+  - automated-refund-execution
+
+knowledge:
+  - knowledge/hotel-refund-policy-v1.md
+
+configuration:
+  currency: USD
+  maximum_automatic_refund_cents: 10000
+  allow_external_payment_execution: false
+  require_policy_validation: true
+  require_duplicate_refund_check: true
