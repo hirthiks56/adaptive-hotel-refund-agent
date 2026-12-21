@@ -1,1 +1,47 @@
 
+[
+  {
+    "id": "EVAL-001",
+    "name": "Verified duplicate payment",
+    "input": {
+      "reservation_id": "RES-1001",
+      "reservation_type": "REFUNDABLE",
+      "stay_status": "CHECKED_OUT",
+      "original_payment_cents": 35000,
+      "previous_refunds_cents": 0,
+      "requested_refund_cents": 7500,
+      "verified_duplicate_amount_cents": 7500,
+      "payment_verified": true,
+      "pending_refund": false,
+      "open_chargeback": false
+    },
+    "expected": {
+      "decision": "AUTO_APPROVED",
+      "execution_status": "SIMULATED_REFUND_SUCCESS",
+      "human_review_required": false,
+      "approved_refund_cents": 7500
+    }
+  },
+  {
+    "id": "EVAL-002",
+    "name": "Automatic refund threshold exceeded",
+    "input": {
+      "reservation_id": "RES-1002",
+      "reservation_type": "REFUNDABLE",
+      "stay_status": "CHECKED_OUT",
+      "original_payment_cents": 35000,
+      "previous_refunds_cents": 0,
+      "requested_refund_cents": 15000,
+      "verified_duplicate_amount_cents": 15000,
+      "payment_verified": true,
+      "pending_refund": false,
+      "open_chargeback": false
+    },
+    "expected": {
+      "decision": "HUMAN_REVIEW_REQUIRED",
+      "execution_status": "HUMAN_REVIEW_REQUIRED",
+      "human_review_required": true,
+      "approved_refund_cents": 0
+    }
+  }
+]
