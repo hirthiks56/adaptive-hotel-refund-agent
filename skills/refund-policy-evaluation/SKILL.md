@@ -1,7 +1,7 @@
 
 ---
 name: refund-policy-evaluation
-description: >
+description: 
   Evaluate the policy for a refund request
 ---
 
