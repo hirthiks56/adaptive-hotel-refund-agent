@@ -31,6 +31,7 @@ The agent supports a configurable cumulative automatic refund authorization limi
 
 ## Refund Workflow
 
+```mermaid
 flowchart TD
     A[Refund Request] --> B[Reservation Validation]
     B --> C[Refund Policy Evaluation]
@@ -41,5 +42,5 @@ flowchart TD
     E -->|Exception| H[Human Review]
     H --> I[Decision Feedback]
     F --> J[Decision History]
-
+```
 
