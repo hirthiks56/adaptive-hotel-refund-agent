@@ -2,9 +2,8 @@ import os
 import frontmatter
 from pathlib import Path
 from openai import OpenAI
-from dotenv import load_dotenv
 
-# load_dotenv()
+
 # os.environ["OPENROUTER_API_KEY"]
 api_key = os.environ["OPENROUTER_API_KEY"]
 
